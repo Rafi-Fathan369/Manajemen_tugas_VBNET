@@ -1,0 +1,67 @@
+D:\Desain Pemvis\AplikasiManajemenTugas\AplikasiManajemenTugas\obj\Debug\net8.0-windows\AplikasiManajemenTugas.vbproj.AssemblyReference.cache
+D:\Desain Pemvis\AplikasiManajemenTugas\AplikasiManajemenTugas\obj\Debug\net8.0-windows\AplikasiManajemenTugas.Form1.resources
+D:\Desain Pemvis\AplikasiManajemenTugas\AplikasiManajemenTugas\obj\Debug\net8.0-windows\AplikasiManajemenTugas.vbproj.GenerateResource.cache
+D:\Desain Pemvis\AplikasiManajemenTugas\AplikasiManajemenTugas\obj\Debug\net8.0-windows\AplikasiManajemenTugas.GeneratedMSBuildEditorConfig.editorconfig
+D:\Desain Pemvis\AplikasiManajemenTugas\AplikasiManajemenTugas\obj\Debug\net8.0-windows\AplikasiManajemenTugas.AssemblyInfoInputs.cache
+D:\Desain Pemvis\AplikasiManajemenTugas\AplikasiManajemenTugas\obj\Debug\net8.0-windows\AplikasiManajemenTugas.AssemblyInfo.vb
+D:\Desain Pemvis\AplikasiManajemenTugas\AplikasiManajemenTugas\obj\Debug\net8.0-windows\AplikasiManajemenTugas.vbproj.CoreCompileInputs.cache
+D:\Desain Pemvis\AplikasiManajemenTugas\AplikasiManajemenTugas\bin\Debug\net8.0-windows\AplikasiManajemenTugas.exe
+D:\Desain Pemvis\AplikasiManajemenTugas\AplikasiManajemenTugas\bin\Debug\net8.0-windows\AplikasiManajemenTugas.deps.json
+D:\Desain Pemvis\AplikasiManajemenTugas\AplikasiManajemenTugas\bin\Debug\net8.0-windows\AplikasiManajemenTugas.runtimeconfig.json
+D:\Desain Pemvis\AplikasiManajemenTugas\AplikasiManajemenTugas\bin\Debug\net8.0-windows\AplikasiManajemenTugas.dll
+D:\Desain Pemvis\AplikasiManajemenTugas\AplikasiManajemenTugas\bin\Debug\net8.0-windows\AplikasiManajemenTugas.pdb
+D:\Desain Pemvis\AplikasiManajemenTugas\AplikasiManajemenTugas\bin\Debug\net8.0-windows\BouncyCastle.Cryptography.dll
+D:\Desain Pemvis\AplikasiManajemenTugas\AplikasiManajemenTugas\bin\Debug\net8.0-windows\Google.Protobuf.dll
+D:\Desain Pemvis\AplikasiManajemenTugas\AplikasiManajemenTugas\bin\Debug\net8.0-windows\K4os.Compression.LZ4.dll
+D:\Desain Pemvis\AplikasiManajemenTugas\AplikasiManajemenTugas\bin\Debug\net8.0-windows\K4os.Compression.LZ4.Streams.dll
+D:\Desain Pemvis\AplikasiManajemenTugas\AplikasiManajemenTugas\bin\Debug\net8.0-windows\K4os.Hash.xxHash.dll
+D:\Desain Pemvis\AplikasiManajemenTugas\AplikasiManajemenTugas\bin\Debug\net8.0-windows\MySql.Data.dll
+D:\Desain Pemvis\AplikasiManajemenTugas\AplikasiManajemenTugas\bin\Debug\net8.0-windows\System.IO.Pipelines.dll
+D:\Desain Pemvis\AplikasiManajemenTugas\AplikasiManajemenTugas\bin\Debug\net8.0-windows\ZstdSharp.dll
+D:\Desain Pemvis\AplikasiManajemenTugas\AplikasiManajemenTugas\bin\Debug\net8.0-windows\runtimes\win-x64\native\comerr64.dll
+D:\Desain Pemvis\AplikasiManajemenTugas\AplikasiManajemenTugas\bin\Debug\net8.0-windows\runtimes\win-x64\native\gssapi64.dll
+D:\Desain Pemvis\AplikasiManajemenTugas\AplikasiManajemenTugas\bin\Debug\net8.0-windows\runtimes\win-x64\native\k5sprt64.dll
+D:\Desain Pemvis\AplikasiManajemenTugas\AplikasiManajemenTugas\bin\Debug\net8.0-windows\runtimes\win-x64\native\krb5_64.dll
+D:\Desain Pemvis\AplikasiManajemenTugas\AplikasiManajemenTugas\bin\Debug\net8.0-windows\runtimes\win-x64\native\krbcc64.dll
+D:\Desain Pemvis\AplikasiManajemenTugas\AplikasiManajemenTugas\obj\Debug\net8.0-windows\Aplikasi.979A9649.Up2Date
+D:\Desain Pemvis\AplikasiManajemenTugas\AplikasiManajemenTugas\obj\Debug\net8.0-windows\AplikasiManajemenTugas.dll
+D:\Desain Pemvis\AplikasiManajemenTugas\AplikasiManajemenTugas\obj\Debug\net8.0-windows\refint\AplikasiManajemenTugas.dll
+D:\Desain Pemvis\AplikasiManajemenTugas\AplikasiManajemenTugas\obj\Debug\net8.0-windows\AplikasiManajemenTugas.pdb
+D:\Desain Pemvis\AplikasiManajemenTugas\AplikasiManajemenTugas\obj\Debug\net8.0-windows\AplikasiManajemenTugas.genruntimeconfig.cache
+D:\Desain Pemvis\AplikasiManajemenTugas\AplikasiManajemenTugas\obj\Debug\net8.0-windows\ref\AplikasiManajemenTugas.dll
+D:\Desain Pemvis\AplikasiManajemenTugas\AplikasiManajemenTugas\obj\Debug\net8.0-windows\AplikasiManajemenTugas.FormMenu.resources
+D:\Desain Pemvis\AplikasiManajemenTugas\AplikasiManajemenTugas\obj\Debug\net8.0-windows\AplikasiManajemenTugas.FormManajemen.resources
+D:\FiksPemvis\AplikasiManajemenTugas\AplikasiManajemenTugas\bin\Debug\net8.0-windows\AplikasiManajemenTugas.exe
+D:\FiksPemvis\AplikasiManajemenTugas\AplikasiManajemenTugas\bin\Debug\net8.0-windows\AplikasiManajemenTugas.deps.json
+D:\FiksPemvis\AplikasiManajemenTugas\AplikasiManajemenTugas\bin\Debug\net8.0-windows\AplikasiManajemenTugas.runtimeconfig.json
+D:\FiksPemvis\AplikasiManajemenTugas\AplikasiManajemenTugas\bin\Debug\net8.0-windows\AplikasiManajemenTugas.dll
+D:\FiksPemvis\AplikasiManajemenTugas\AplikasiManajemenTugas\bin\Debug\net8.0-windows\AplikasiManajemenTugas.pdb
+D:\FiksPemvis\AplikasiManajemenTugas\AplikasiManajemenTugas\bin\Debug\net8.0-windows\BouncyCastle.Cryptography.dll
+D:\FiksPemvis\AplikasiManajemenTugas\AplikasiManajemenTugas\bin\Debug\net8.0-windows\Google.Protobuf.dll
+D:\FiksPemvis\AplikasiManajemenTugas\AplikasiManajemenTugas\bin\Debug\net8.0-windows\K4os.Compression.LZ4.dll
+D:\FiksPemvis\AplikasiManajemenTugas\AplikasiManajemenTugas\bin\Debug\net8.0-windows\K4os.Compression.LZ4.Streams.dll
+D:\FiksPemvis\AplikasiManajemenTugas\AplikasiManajemenTugas\bin\Debug\net8.0-windows\K4os.Hash.xxHash.dll
+D:\FiksPemvis\AplikasiManajemenTugas\AplikasiManajemenTugas\bin\Debug\net8.0-windows\MySql.Data.dll
+D:\FiksPemvis\AplikasiManajemenTugas\AplikasiManajemenTugas\bin\Debug\net8.0-windows\System.IO.Pipelines.dll
+D:\FiksPemvis\AplikasiManajemenTugas\AplikasiManajemenTugas\bin\Debug\net8.0-windows\ZstdSharp.dll
+D:\FiksPemvis\AplikasiManajemenTugas\AplikasiManajemenTugas\bin\Debug\net8.0-windows\runtimes\win-x64\native\comerr64.dll
+D:\FiksPemvis\AplikasiManajemenTugas\AplikasiManajemenTugas\bin\Debug\net8.0-windows\runtimes\win-x64\native\gssapi64.dll
+D:\FiksPemvis\AplikasiManajemenTugas\AplikasiManajemenTugas\bin\Debug\net8.0-windows\runtimes\win-x64\native\k5sprt64.dll
+D:\FiksPemvis\AplikasiManajemenTugas\AplikasiManajemenTugas\bin\Debug\net8.0-windows\runtimes\win-x64\native\krb5_64.dll
+D:\FiksPemvis\AplikasiManajemenTugas\AplikasiManajemenTugas\bin\Debug\net8.0-windows\runtimes\win-x64\native\krbcc64.dll
+D:\FiksPemvis\AplikasiManajemenTugas\AplikasiManajemenTugas\obj\Debug\net8.0-windows\AplikasiManajemenTugas.vbproj.AssemblyReference.cache
+D:\FiksPemvis\AplikasiManajemenTugas\AplikasiManajemenTugas\obj\Debug\net8.0-windows\AplikasiManajemenTugas.Form1.resources
+D:\FiksPemvis\AplikasiManajemenTugas\AplikasiManajemenTugas\obj\Debug\net8.0-windows\AplikasiManajemenTugas.FormManajemen.resources
+D:\FiksPemvis\AplikasiManajemenTugas\AplikasiManajemenTugas\obj\Debug\net8.0-windows\AplikasiManajemenTugas.FormMenu.resources
+D:\FiksPemvis\AplikasiManajemenTugas\AplikasiManajemenTugas\obj\Debug\net8.0-windows\AplikasiManajemenTugas.vbproj.GenerateResource.cache
+D:\FiksPemvis\AplikasiManajemenTugas\AplikasiManajemenTugas\obj\Debug\net8.0-windows\AplikasiManajemenTugas.GeneratedMSBuildEditorConfig.editorconfig
+D:\FiksPemvis\AplikasiManajemenTugas\AplikasiManajemenTugas\obj\Debug\net8.0-windows\AplikasiManajemenTugas.AssemblyInfoInputs.cache
+D:\FiksPemvis\AplikasiManajemenTugas\AplikasiManajemenTugas\obj\Debug\net8.0-windows\AplikasiManajemenTugas.AssemblyInfo.vb
+D:\FiksPemvis\AplikasiManajemenTugas\AplikasiManajemenTugas\obj\Debug\net8.0-windows\AplikasiManajemenTugas.vbproj.CoreCompileInputs.cache
+D:\FiksPemvis\AplikasiManajemenTugas\AplikasiManajemenTugas\obj\Debug\net8.0-windows\Aplikasi.979A9649.Up2Date
+D:\FiksPemvis\AplikasiManajemenTugas\AplikasiManajemenTugas\obj\Debug\net8.0-windows\AplikasiManajemenTugas.dll
+D:\FiksPemvis\AplikasiManajemenTugas\AplikasiManajemenTugas\obj\Debug\net8.0-windows\refint\AplikasiManajemenTugas.dll
+D:\FiksPemvis\AplikasiManajemenTugas\AplikasiManajemenTugas\obj\Debug\net8.0-windows\AplikasiManajemenTugas.pdb
+D:\FiksPemvis\AplikasiManajemenTugas\AplikasiManajemenTugas\obj\Debug\net8.0-windows\AplikasiManajemenTugas.genruntimeconfig.cache
+D:\FiksPemvis\AplikasiManajemenTugas\AplikasiManajemenTugas\obj\Debug\net8.0-windows\ref\AplikasiManajemenTugas.dll
+D:\FiksPemvis\AplikasiManajemenTugas\AplikasiManajemenTugas\obj\Debug\net8.0-windows\AplikasiManajemenTugas.FormLaporan.resources
